@@ -1,0 +1,22 @@
+[
+  {
+    "id": "kb1",
+    "title": "How to restart the service",
+    "content": "To restart the service use `systemctl restart myservice`. Check `systemctl status myservice` for detailed status. If the service fails, inspect /var/log/myservice.log"
+  },
+  {
+    "id": "kb2",
+    "title": "Payment failed error 402",
+    "content": "If payment fails with error 402, verify card details, ensure sufficient funds, try alternative payment method. Contact billing support with transaction id."
+  },
+  {
+    "id": "kb3",
+    "title": "How to upgrade subscription",
+    "content": "To upgrade your subscription, go to the billing page -> Plans -> Upgrade. Billing proration will apply and invoice will be emailed."
+  },
+  {
+    "id": "kb4",
+    "title": "API rate limits",
+    "content": "Our API rate limits are 1000 requests per minute. If you exceed, you'll receive HTTP 429. Use exponential backoff and check X-RateLimit-Remaining header."
+  }
+]
